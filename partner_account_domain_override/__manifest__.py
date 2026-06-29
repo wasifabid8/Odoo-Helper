@@ -37,9 +37,9 @@
     """,
     'sequence': -100,
     'category': 'Accounting',
-    'author': 'Wasif Abid',
-    'maintainer': 'Wasif Abid',
-    'website': 'Coming Soon',
+    'author': 'Global Solutions',
+    'maintainer': 'Global Solutions',
+    'website': 'https://www.globalsolutions.sa/',
     'license': 'LGPL-3',
     'depends': [
         'account',
